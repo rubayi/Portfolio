@@ -1,54 +1,86 @@
 # Hi, I'm Misook Lee 👋
 
-**Full Stack Engineer** with 15+ years building scalable enterprise systems across government, tourism, and e-commerce sectors.
+**Systems Administrator & IT Support Specialist** with 15+ years of experience managing enterprise infrastructure, configuring hardware/software, and providing technical support across government, tourism, and e-commerce sectors.
 
-📍 Based in Honolulu, HI | 🌐 Open to Remote | 🇺🇸 U.S. Permanent Resident
-
----
-
-## 🛠️ Tech Stack
-
-**Backend**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vue.js&logoColor=4FC08D)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-
-**Database & Cloud**
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+📍 Based in Honolulu, HI | 🌐 Remote & On-site | 🇺🇸 U.S. Permanent Resident (No Sponsorship Required)
 
 ---
 
-## 🚀 Featured Projects
+## 🛠️ Technical Skills
+
+| Category | Skills |
+|----------|--------|
+| **Operating Systems** | Windows Server 2016/2019/2022, Windows 10/11, Linux (Ubuntu, CentOS) |
+| **Cloud & Infrastructure** | AWS (EC2, RDS, S3, IAM), Docker, Jenkins CI/CD |
+| **Networking** | LAN/WAN configuration, TCP/IP, DNS, DHCP, VPN, VoIP |
+| **Servers** | IIS, Apache, Nginx, Tomcat — setup, configuration, and maintenance |
+| **Databases** | Oracle, MySQL, PostgreSQL, MS SQL Server — administration & optimization |
+| **Security** | Patch management, firewall configuration, AES-256 encryption, RBAC, MFA |
+| **Productivity & MDM** | Microsoft 365, Active Directory, Group Policy, Mobile Device Management |
+| **Languages** | Java, Python, PHP, JavaScript, Bash scripting |
+
+---
+
+## 💼 Professional Experience
+
+### Systems Administrator & Lead Developer — Technology Company
+*Honolulu, HI | 2023 – 2024*
+
+- Managed AWS infrastructure (EC2, RDS, S3) and IIS web servers; maintained **99.95% uptime SLA**
+- Configured and deployed CI/CD pipelines via GitHub Actions, reducing deployment errors by **80%**
+- Set up user accounts, workstations, and access controls for development and operations staff
+- Performed patch management and security hardening across all servers and endpoints
+- Provided Tier 1–3 technical support; resolved issues in cloud services, networking, and application performance
+- Coordinated remote and on-site troubleshooting for software/hardware outages
+
+---
+
+### Systems Administrator & Senior Developer — Government IT Projects *(South Korea)*
+*2010 – 2022*
+
+- Administered Linux/Oracle database servers supporting **10M+ annual transactions** for public-sector portals
+- Implemented end-to-end AES-256 encryption for sensitive citizen data; achieved zero security incidents over 7+ years
+- Deployed enterprise-grade Learning Management System for international airport, serving **3,000+ staff** across 12 departments
+- Automated HR data synchronization workflows, reducing manual data entry by **95%**
+- Managed server installation, configuration, and ongoing maintenance for multi-department ERP system
+- Performed root-cause analysis on system outages; ensured SLA compliance across Oracle 11g clusters
+
+---
+
+### Junior Developer & IT Support — Software Companies *(South Korea)*
+*2007 – 2010*
+
+- Provided Tier 1/2 desktop and application support for internal staff
+- Installed, configured, and maintained hardware, software, and peripheral devices
+- Assisted with LAN/WAN network setup and troubleshooting
+- Documented IT procedures and created user training materials
+
+---
+
+## 🚀 Recent Projects
 
 ### [Travel Planner API](./travel-planner-api)
-> RESTful API for travel itinerary management with JWT authentication
-- **Stack:** Java 17, Spring Boot 3.x, JPA/Hibernate, MySQL, AWS EC2
-- **Features:** User auth, itinerary CRUD, budget tracking, group collaboration
+> RESTful API backend with full infrastructure management
+- **Stack:** Java 17, Spring Boot, MySQL, AWS EC2
+- **Infra:** EC2 provisioning, RDS setup, S3 storage, IAM roles configuration
 
 ### [Tourism Dashboard](./tourism-dashboard)
-> Real-time analytics dashboard for tourism business operations
-- **Stack:** React 18, TypeScript, Chart.js, REST API integration
-- **Features:** Revenue analytics, booking trends, inventory management
+> Real-time analytics dashboard with cloud deployment
+- **Stack:** React 18, TypeScript, REST API
+- **Infra:** AWS deployment, performance monitoring, uptime management
 
 ---
 
-## 💼 Professional Highlights
+## 🏆 Key Strengths for IT Support Roles
 
-- 🏛️ **Government Systems:** Architected encryption system securing 50M+ citizen records for Korean Ministry of Interior
-- 📈 **Performance:** Optimized database queries achieving 40% improvement in report generation
-- 👥 **Leadership:** Led development teams and mentored junior developers
-- 🌏 **Bilingual:** Fluent in English & Korean
+- ✅ **Troubleshooting:** Diagnosed and resolved complex system, network, and application issues across enterprise environments
+- ✅ **Server Management:** Hands-on setup, configuration, and maintenance of Windows/Linux servers
+- ✅ **Cloud Support:** AWS infrastructure management including EC2, RDS, S3, and IAM
+- ✅ **Networking:** LAN/WAN configuration, DNS/DHCP management, VPN and VoIP support
+- ✅ **Patch Management:** Systematic patch deployment and security compliance across multiple systems
+- ✅ **User Support:** Account setup, workstation configuration, and end-user training
+- ✅ **AI & Automation:** Built AI-assisted systems to automate monitoring and diagnostics
+- ✅ **Bilingual:** English & Korean — effective communication with diverse teams
 
 ---
 
@@ -59,4 +91,7 @@
 
 ---
 
-*Currently seeking Full Stack Engineer opportunities | Available immediately*
+> 📌 *This branch (`itsupport`) showcases IT Support & Systems Administration experience.*
+> *For Full Stack Engineer portfolio, see the [main branch](https://github.com/rubayi/Portfolio).*
+
+*Available immediately | Physical requirements met (lifting 50lbs, ladder work)*
